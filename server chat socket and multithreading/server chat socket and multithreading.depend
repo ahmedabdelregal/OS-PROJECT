@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1796330217 source:d:\level-3-1\os\os-project\server chat socket and multithreading\main.cpp
+	<winsock2.h>
+	<ws2tcpip.h>
+	<windows.h>
+	<commctrl.h>
+	<uxtheme.h>
+	<algorithm>
+	<atomic>
+	<mutex>
+	<string>
+	<thread>
+	<vector>
+
